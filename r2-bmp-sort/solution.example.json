@@ -1,6 +1,6 @@
 {
-  "author": "Фамилия Имя",
-  "language": "C++17",
-  "build": "g++ -O2 -std=c++17 -o restore main.cpp",
-  "run": "./restore"
+  "author": "Peresypkina Nastya",
+  "language": "Python 3",
+  "build": "python3 -m py_compile solution.py",
+  "run": "python3 solution.py"
 }

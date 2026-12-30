@@ -1,4 +1,0 @@
-LOGIN alice
-LOGIN bob
-LOGOUT alice
-LOGOUT bob
